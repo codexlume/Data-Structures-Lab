@@ -8,7 +8,7 @@ for(int i = 0; i < 5; i++)
 cout << "Enter marks of student " << i + 1 << ": ";
 cin >> marks[i];
 }
-cout << "\nStudents Marks:" << endl;
+cout << "Students Marks:" << endl;
 for(int i = 0; i < 5; i++)
 {
 cout << "Student " << i + 1 << " = " << marks[i] << endl;
